@@ -12,8 +12,16 @@ Welcome to the devops-stars-training wiki!
 5. **Resource Availability**: Any resources (team members, tools, environment, etc.) needed to complete the task are available or will be during the sprint.
 
 * Definition of done (DoD)
+1. **Code Complete**: The code has been written and is fully implemented according to the acceptance criteria.
+2. **Peer Review**: Code has been reviewed by at least one other developer, and any necessary changes or improvements have been made.
+3. **Bug Free**: All critical bugs and issues identified during development and testing are resolved, and the product is stable.
+4. **Acceptance Criteria Met**: All acceptance criteria outlined in the user story or task are fully met, and the feature behaves as expected.
+5. **Deployable**: The feature is fully deployable to the relevant environment (e.g., development or main) without further work required.
 
 * Acceptance criteria (AC)
+1. Functional Behavior: The feature must behave as expected for all specified use cases, including edge cases and error handling.
+2. Usability and User Experience: Any usability considerations that should be met, such as ensuring the feature is intuitive and easy to use.
+3. Performance: The system responds within the expected time frame (e.g., page load times under X seconds).
 
 ## Documentation
 ### Overview
