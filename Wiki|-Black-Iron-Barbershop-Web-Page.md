@@ -30,7 +30,7 @@ Rules:
 - The page background is black 
 
 
-### "Rezervēt laiku" Modal:
+### "Rezervēt laiku" Modal
 When "Rezervēt laiku" button is clicked, a modal window opens:
 
 - Input fields for the customer name and telephone number.
