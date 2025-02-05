@@ -17,5 +17,21 @@ Fixed header with sections:
 
 Kontakti, Par Mums, Mūsu Barberi with functionality to scroll to the corresponding sections.
 
+### Barber cards
+Three barber cards, each containing:
+•	Barber name.
+•	Experience details.
+•	Pricing information (individual service and Tēvs + dēls  package).
+•	A "Rezervēt laiku" button for each barber.
+
+### "Rezervēt laiku" Modal:
+When "Rezervēt laiku" button is clicked, a modal window opens:
+
+- Input fields for the customer name and telephone number.
+- A dropdown list to select an appointment time (from 08:00 to 21:00)- by 1 hour.
+Two buttons:
+Rezervēt – Confirms the booking.
+Aizvērt – Closes the modal without doing anything.
+
 
 ## License
