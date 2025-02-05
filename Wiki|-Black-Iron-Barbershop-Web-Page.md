@@ -4,8 +4,15 @@ Welcome to the devops-stars-training wiki!
 
 ## Criteria
 
-* Definition of ready (DoR)
+* Definition of ready (DoR):
+1. **Clear and Concise Description**: The task is well-defined, with clear goals, and easily understandable for everyone involved.
+2. **No Blockers**: There are no known issues or roadblocks that prevent work from starting.
+3. **Estimations Provided**: The user story or task has been estimated by the team (e.g., in story points or time).
+4. **Test Plan or Strategy**: There is a clear strategy for how the feature will be tested (unit tests, integration tests, UAT, etc.).
+5. **Resource Availability**: Any resources (team members, tools, environment, etc.) needed to complete the task are available or will be during the sprint.
+
 * Definition of done (DoD)
+
 * Acceptance criteria (AC)
 
 ## Documentation
