@@ -24,6 +24,11 @@ Three barber cards, each containing:
 •	Pricing information (individual service and Tēvs + dēls  package).
 •	A "Rezervēt laiku" button for each barber.
 
+Rules:
+- The header remains fixed at the top of the page.
+- The page background is black 
+
+
 ### "Rezervēt laiku" Modal:
 When "Rezervēt laiku" button is clicked, a modal window opens:
 
