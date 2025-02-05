@@ -4,3 +4,9 @@ The Black Iron Barbershop - single-page website designed to showcase the barbers
 
 
 # Header
+Fixed header with sections:
+
+Kontakti,
+Par Mums,
+Mūsu Barberi
+with functionality to scroll to the corresponding sections.
