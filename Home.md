@@ -34,10 +34,10 @@ Kontakti, Par Mums, Mūsu Barberi with functionality to scroll to the correspond
 
 ### Barber cards
 Three barber cards, each containing:
-•	Barber name.
-•	Experience details.
-•	Pricing information (individual service and Tēvs + dēls  package)
-•	A "Rezervēt laiku" button for each barber
+* Barber name
+* Experience details
+* Pricing information (individual service and Tēvs + dēls  package)
+* A "Rezervēt laiku" button for each barber
 
 Rules:
 - The header remains fixed at the top of the page
