@@ -28,6 +28,7 @@ Welcome to the devops-stars-training wiki!
 5. **Deployable**: The feature is fully deployable to the relevant environment (e.g., development or main) without further work required.
 
 * Acceptance criteria (AC)
+
 ** Katram uzdevumam ir savs, definējās pie uzdevuma**
 1. Functional Behavior: The feature must behave as expected for all specified use cases, including edge cases and error handling.
 2. Usability and User Experience: Any usability considerations that should be met, such as ensuring the feature is intuitive and easy to use.
