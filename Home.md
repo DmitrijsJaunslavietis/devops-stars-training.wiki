@@ -13,6 +13,14 @@ Welcome to the devops-stars-training wiki!
 
 * Definition of done (DoD)
 1. **Code Complete**: The code has been written and is fully implemented according to the acceptance criteria.
+    * Lai kods tiktu uzskatīts par pabeigtu, tad ir nepieciešams, lai kods tiktu uzrakstīts un pārbaudīts pēc "*Acceptance Criteria*" prasībām.
+    <br>
+    Piemērs: **Jāizveido meklēšanas ievades lauks ar *debounce* funkcionalitāti**
+    <br>
+    *AC piemēri*:
+        * Kodam jābūt ātram (optimizētam): Nedrīkst raksīt datubāzes vaicājumus, kas atpakaļ saņems lielu datu daudzumu.
+        * Kodam jābūt aprakstītam: Nedrīkst atstāt funkcionalitāti neaprakstītu, it īpaši, ja kods ir grūti salasāms (piem. daudz *for* cikli)
+        * Koda struktūrai jāsakrīt ar pārējo repozitoriju: Jāpieturās pie viena principa (piem. izmantot *prettier* bibliotēku), savādāk kods ir grūti salasāms.
 2. **Peer Review**: Code has been reviewed by at least one other developer, and any necessary changes or improvements have been made.
 3. **Bug Free**: All critical bugs and issues identified during development and testing are resolved, and the product is stable.
 4. **Acceptance Criteria Met**: All acceptance criteria outlined in the user story or task are fully met, and the feature behaves as expected.
