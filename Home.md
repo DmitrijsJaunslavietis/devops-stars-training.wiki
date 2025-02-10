@@ -19,9 +19,8 @@ Welcome to the devops-stars-training wiki!
 
     *AC piemēri*:
 
-        * Kodam jābūt ātram (optimizētam): Nedrīkst raksīt datubāzes vaicājumus, kas atpakaļ saņems lielu datu daudzumu.
-        * Kodam jābūt aprakstītam: Nedrīkst atstāt funkcionalitāti neaprakstītu, it īpaši, ja kods ir grūti salasāms (piem. daudz *for* cikli)
-        * Koda struktūrai jāsakrīt ar pārējo repozitoriju: Jāpieturās pie viena principa (piem. izmantot *prettier* bibliotēku), savādāk kods ir grūti salasāms.
+        * Kodam jābūt ātram (optimizētam) - vaicājuma rezultātam ne ilgākam par 0.5 sekundēm: Nedrīkst raksīt datubāzes vaicājumus, kas atpakaļ saņems lielu datu daudzumu.
+        * Sarežģītākai funkcionalitātei jābūt aprakstītai: Nedrīkst atstāt funkcionalitāti ar cikliem neaprakstītu.
 2. **Peer Review**: Code has been reviewed by at least one other developer, and any necessary changes or improvements have been made.
 3. **Bug Free**: All critical bugs and issues identified during development and testing are resolved, and the product is stable.
 4. **Acceptance Criteria Met**: All acceptance criteria outlined in the user story or task are fully met, and the feature behaves as expected.
