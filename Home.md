@@ -16,7 +16,6 @@ Welcome to the devops-stars-training wiki!
     * Lai kods tiktu uzskatīts par pabeigtu, tad ir nepieciešams, lai kods tiktu uzrakstīts un pārbaudīts pēc "*Acceptance Criteria*" prasībām.
     <br>
     Piemērs: **Jāizveido meklēšanas ievades lauks ar *debounce* funkcionalitāti**
-    <br>
     *AC piemēri*:
         * Kodam jābūt ātram (optimizētam): Nedrīkst raksīt datubāzes vaicājumus, kas atpakaļ saņems lielu datu daudzumu.
         * Kodam jābūt aprakstītam: Nedrīkst atstāt funkcionalitāti neaprakstītu, it īpaši, ja kods ir grūti salasāms (piem. daudz *for* cikli)
