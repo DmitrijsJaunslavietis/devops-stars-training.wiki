@@ -1,1 +1,1 @@
-##Branch naming - bi0007/barbers-andris
+## Branch naming - bi0007/barbers-andris
