@@ -63,8 +63,8 @@ Two buttons:
 Rezervēt – Confirms the booking.
 Aizvērt – Closes the modal without doing anything.
 
-### Board
-## Ticket naming convention
+## Board
+### Ticket naming convention
 `<ticket number>/<ticket title>` <br>
 Example: "bi0007/barbers-andris"
 
