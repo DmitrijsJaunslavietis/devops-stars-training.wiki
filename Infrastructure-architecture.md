@@ -1,4 +1,3 @@
-# Infrastructure architecture
 
 <Te attēls>
 
