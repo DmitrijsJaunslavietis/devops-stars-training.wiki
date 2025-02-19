@@ -1,0 +1,23 @@
+# Architecture of infrastructure
+
+<Te attēls>
+
+The Project Black Iron infrastructure architecture is quite simple, as it currently serves only a single static HTML page. However, it could also be used for a backend application and the implementation of various services in the future.
+
+As shown in Fig. (link), the project will be hosted on the AWS cloud platform, where two main functionalities will be implemented:
+
+* Serving the latest production version of the application to clients
+* Continuous integration of the project for developers
+
+AWS instance will have Ubuntu LTS OS.
+
+## Development part
+
+As show in Fig. (link), for Continuous integration purposes infrastructure consists of Github hosted repository, from where latest changes will be served to the AWS cloud virtual machine.
+
+## Client
+
+Client serving side of infrastructure consists of:
+
+* HTTP server Apache (2.4.43) - for HTTP server functions;
+* DNS server - AWS DNS server
