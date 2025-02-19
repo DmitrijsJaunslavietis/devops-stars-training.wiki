@@ -1,10 +1,10 @@
 
-![architecture-black-iron drawio](https://github.com/user-attachments/assets/646a5063-636f-4d60-bfb0-e940e95eb555)
-
+![Infrastructure architecture](https://github.com/user-attachments/assets/646a5063-636f-4d60-bfb0-e940e95eb555)
+*Fig. IA.1*
 
 The Project Black Iron infrastructure architecture is quite simple, as it currently serves only a single static HTML page. However, it could also be used for a backend application and the implementation of various services in the future.
 
-As shown in Fig. (link), the project will be hosted on the AWS cloud platform, where two main functionalities will be implemented:
+As shown in Fig. [IA.1](https://github.com/user-attachments/assets/646a5063-636f-4d60-bfb0-e940e95eb555), the project will be hosted on the AWS cloud platform, where two main functionalities will be implemented:
 
 * Serving the latest production version of the application to clients
 * Continuous integration of the project for developers
