@@ -20,4 +20,4 @@ As show in Fig. [IA.1](https://github.com/user-attachments/assets/646a5063-636f-
 Client serving side, as show in Fig. [IA.1](https://github.com/user-attachments/assets/646a5063-636f-4d60-bfb0-e940e95eb555), of infrastructure consists of:
 
 * HTTP server Apache (2.4.43) - for HTTP server functions;
-* DNS server - AWS DNS server
+* DNS server - nic.lv
