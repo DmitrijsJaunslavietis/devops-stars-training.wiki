@@ -1,4 +1,4 @@
-# Architecture of infrastructure
+# Infrastructure architecture
 
 <Te attēls>
 
